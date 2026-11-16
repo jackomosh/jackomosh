@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://media.licdn.com/dms/image/v2/D4D16AQHCZWVwJsrm9A/profile-displaybackgroundimage-shrink_200_800/B4DZjQzEAGHYAg-/0/1755849704816?e=1794441600&v=beta&t=WxdTRQnUCW7WhPbLSwr0bncxYJ-HL6nQLkqNBeX1_LY"
+    src="https://media.licdn.com/dms/image/v2/D4D16AQHCZWVwJsrm9A/profile-displaybackgroundimage-shrink_200_800/B4DZjQzEAGHYAg-/0/1755849704816?e=2147483647&v=beta&t=XsHwKNHz_jz7vyyuozXr3H4JBfDP9VME-3jZ8db1t74"
     alt="banner"
     width="100%"
   />
