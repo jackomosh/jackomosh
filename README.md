@@ -27,7 +27,7 @@ I'm a Software Developer and Technical Lead with over 6 years of experience engi
 * **Current Focus:** Full-stack ecosystem engineering, advanced system architectures, & technical leadership.
 * **Affiliation:** Apprentice at Zone01 Kisumu.
 * **Core Specialty:** Payment gateway integrations (M-Pesa Daraja APIs, Paystack, Stripe).
-* **Advisory & Consulting:** Go, Python, System Design, SEO Automation, Technical Support Operations, & Infrastructure Optimization.
+* **Advisory & Consulting:** Go, Python, System Design, SEO Automation, Technical Support Operations and Infrastructure Optimization.
 
 ---
 
