@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/github/followers/jackomosh?label=FOLLOWERS&color=000000&style=flat-square&logo=github&logoColor=white" alt="Followers" />
 </p>
 
-[Portfolio](https://jackomosh.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/ogondajack/) | [WhatsApp](https://wa.me/254703489975)
+[Portfolio](https://jackomosh.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/ogondajack/)
 
 ---
 
