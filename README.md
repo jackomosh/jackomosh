@@ -6,7 +6,7 @@
   />
 </p>
 
-# Ogonda Jack Omondi
+# Ogonda Jack
 **Technical Lead and Full Stack Software Developer**
 ---
 *Go • Python • M-Pesa / Payment Integration • Fintech • System Design*
@@ -22,7 +22,11 @@
 
 ### Overview
 
-I'm a Software Developer and Technical Lead with over 6 years of experience engineering high-availability web applications, automating complex payment processing pipelines, and directing technical teams. In addition to core software development, I bring extensive background as a Customer Support and Client Relations Lead with hands-on experience in technical customer support, sales, and marketing operations.
+I'm a Software Developer and Yours faithfully,
+
+Jack Ogonda Omondi
+0703 489 975
+jackomosh6@gmail.comTechnical Lead with over 6 years of experience engineering high-availability web applications, automating complex payment processing pipelines, and directing technical teams. In addition to core software development, I bring extensive background as a Customer Support and Client Relations Lead with hands-on experience in technical customer support, sales, and marketing operations.
 
 * **Current Focus:** Full-stack ecosystem engineering, advanced system architectures, & technical leadership.
 * **Affiliation:** Apprentice at Zone01 Kisumu.
